@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="form-card"><h1>建立校園帳號</h1><form method="post">{% csrf_token %}{{ form.as_p }}<button class="btn btn-success w-100">註冊</button></form></div>{% endblock %}

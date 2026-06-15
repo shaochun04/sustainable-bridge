@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="form-card"><h1>確認刪除</h1><p>確定要刪除「{{ object }}」嗎？此動作無法復原。</p><form method="post">{% csrf_token %}<button class="btn btn-danger">確認刪除</button></form></div>{% endblock %}
